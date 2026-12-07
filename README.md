@@ -1,4 +1,6 @@
-# catastro-enrichment-es
+<img src="https://raw.githubusercontent.com/arielgiamportone/catastro-enrichment-es/main/assets/banner.webp" width="100%" alt="catastro-enrichment-es banner"/>
+
+<p align="center"><b>English</b> · <a href="https://github.com/arielgiamportone/catastro-enrichment-es/blob/main/README.es.md">Español</a></p>
 
 [![CI](https://github.com/arielgiamportone/catastro-enrichment-es/actions/workflows/ci.yml/badge.svg)](https://github.com/arielgiamportone/catastro-enrichment-es/actions/workflows/ci.yml)
 [![PyPI](https://img.shields.io/pypi/v/catastro-enrich.svg)](https://pypi.org/project/catastro-enrich/)
