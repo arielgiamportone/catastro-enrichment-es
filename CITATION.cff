@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: >-
+  Si usás este trabajo, citalo con estos metadatos.
+  If you use this work, please cite it using these metadata.
+type: software
+title: "catastro-enrich: Spanish cadastre enrichment for property inventories"
+abstract: >-
+  Enrich Spanish property inventories with cadastral data (DGC and foral cadastres), fallback geocoding and licence-aware imagery. Clean-room case study.
+authors:
+  - family-names: Giamportone
+    given-names: Ariel Luján
+    orcid: "https://orcid.org/0009-0000-1607-9743"
+version: 0.1.0
+date-released: "2026-11-19"
+license: MIT
+repository-code: "https://github.com/arielgiamportone/catastro-enrichment-es"
+url: "https://pypi.org/project/catastro-enrich/"
+keywords:
+  - "cadastre"
+  - "Spain"
+  - "geocoding"
+  - "public sector"
+  - "inventory"
